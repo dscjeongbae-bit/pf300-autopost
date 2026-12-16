@@ -1,18 +1,10 @@
 {
  "posted": [
-  "01_itch-shower",
-  "01_shower-water",
-  "02_chlorine-smell",
-  "02_rust-water",
-  "03_filter-grade",
-  "03_showerhead-scale",
-  "04_water-temp",
-  "05_seasonal-dry",
-  "07_qna-purifier"
+  "01_itch-shower"
  ],
  "last": {
-  "set": "07_qna-purifier",
-  "media_id": "18041501192893786",
-  "sha": "9090f57294c58797672e3dfc9b72e1a7e4ac341a"
+  "set": "01_itch-shower",
+  "media_id": "18119838668275473",
+  "sha": "6b776d7fc4fd9854e4d691bc6728a41d23f83333"
  }
 }
