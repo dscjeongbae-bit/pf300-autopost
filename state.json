@@ -1,10 +1,11 @@
 {
  "posted": [
-  "01_itch-shower"
+  "01_itch-shower",
+  "01_shower-water"
  ],
  "last": {
-  "set": "01_itch-shower",
-  "media_id": "18119838668275473",
-  "sha": "6b776d7fc4fd9854e4d691bc6728a41d23f83333"
+  "set": "01_shower-water",
+  "media_id": "18113918117192567",
+  "sha": "3c19a98a966148097f739af0c0e4713d82397fa7"
  }
 }
