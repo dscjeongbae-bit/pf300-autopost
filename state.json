@@ -5,11 +5,12 @@
   "02_chlorine-smell",
   "02_rust-water",
   "03_filter-grade",
-  "03_showerhead-scale"
+  "03_showerhead-scale",
+  "04_water-temp"
  ],
  "last": {
-  "set": "03_showerhead-scale",
-  "media_id": "17931865539441948",
-  "sha": "25917e3f76d6b76e22fd6b9c8c644be23bbe816d"
+  "set": "04_water-temp",
+  "media_id": "18080463470765228",
+  "sha": "6f7fe041dd98b37818d7df9f989569cd62a41f55"
  }
 }
