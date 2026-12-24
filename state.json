@@ -7,11 +7,12 @@
   "03_filter-grade",
   "03_showerhead-scale",
   "04_water-temp",
-  "05_seasonal-dry"
+  "05_seasonal-dry",
+  "07_qna-purifier"
  ],
  "last": {
-  "set": "05_seasonal-dry",
-  "media_id": "18152409637604337",
-  "sha": "d7ff5e0cb2fab8d9cb8e8e1b3d73ece1a2f8a037"
+  "set": "07_qna-purifier",
+  "media_id": "18441000904149744",
+  "sha": "14a3135215e3b4510834e2793a94bcd49545da16"
  }
 }
