@@ -4,11 +4,12 @@
   "01_shower-water",
   "02_chlorine-smell",
   "02_rust-water",
-  "03_filter-grade"
+  "03_filter-grade",
+  "03_showerhead-scale"
  ],
  "last": {
-  "set": "03_filter-grade",
-  "media_id": "18112955591192972",
-  "sha": "466a1ef1e4db7b2aa58eaf3be2c3e0cd0acb1b53"
+  "set": "03_showerhead-scale",
+  "media_id": "18397916794238799",
+  "sha": "3f932e88c6372a95ee5b7d63081229b954690788"
  }
 }
