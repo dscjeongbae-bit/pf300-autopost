@@ -6,11 +6,12 @@
   "02_rust-water",
   "03_filter-grade",
   "03_showerhead-scale",
-  "04_water-temp"
+  "04_water-temp",
+  "05_seasonal-dry"
  ],
  "last": {
-  "set": "04_water-temp",
-  "media_id": "18170389216494784",
-  "sha": "3a1bd633b70827d1164c0289bb696a129c2157d3"
+  "set": "05_seasonal-dry",
+  "media_id": "18108752825056621",
+  "sha": "1b4c6cbd11030316bf0d28c22f4d3a286a857f5c"
  }
 }
